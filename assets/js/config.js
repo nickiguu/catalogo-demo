@@ -6,7 +6,7 @@ export const config = {
   domain: 'meusite.com.br',
   // WhatsApp comercial com DDI + DDD, só números. Ex.: '5562999999999'.
   // Enquanto estiver vazio, os botões abrem o WhatsApp para o visitante escolher o contato.
-  whatsapp: '',
+  whatsapp: '556291716351',
   // Mensagens que já chegam escritas no seu WhatsApp quando o visitante clica.
   messages: {
     default: 'Olá! Vi a demonstração de catálogo digital e quero saber mais.',
