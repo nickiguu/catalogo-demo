@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Vitro · Catálogo digital para o seu negócio</title>
+  <meta name="description" content="Experimente ao vivo um catálogo digital profissional: escolha o segmento da sua loja, navegue pelos produtos, monte a sacola e veja como o pedido chega no WhatsApp." />
+  <meta name="theme-color" content="#0B0A12" />
+  <meta property="og:title" content="Vitro · Experimente um catálogo digital" />
+  <meta property="og:description" content="Escolha o segmento da sua loja e veja na hora como seria o seu catálogo digital." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Cormorant+Garamond:wght@500;600&family=Space+Grotesk:wght@400;500;700&family=Nunito:wght@500;700;800;900&family=Archivo:wght@500;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+  <link rel="stylesheet" href="assets/css/catalog.css" />
+  <script type="module" src="assets/js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#demo">Pular para a demonstração</a>
+
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="logo" href="#topo" aria-label="Vitro, início"><span class="logo-mark" aria-hidden="true"></span><span data-brand>Vitro</span></a>
+      <nav class="nav-links" aria-label="Principal">
+        <a href="#demo">Demonstração</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="btn sm" data-wa="catalog" href="#contato">Quero meu catálogo</a>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- ======================= TOPO ======================= -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="kicker"><span class="pulse" aria-hidden="true"></span>Demonstração interativa</p>
+          <h1>Seu negócio merece muito mais do que uma <em>lista de produtos</em> no WhatsApp.</h1>
+          <p class="lead">Transforme seus produtos em um catálogo digital profissional, organizado e acessível de qualquer lugar. Seu cliente escolhe, monta o pedido e ele chega pronto no seu WhatsApp.</p>
+          <div class="hero-cta">
+            <a class="btn lg" href="#demo">Experimente um catálogo</a>
+            <a class="btn ghost lg" href="#como-funciona">Veja como funciona</a>
+          </div>
+          <ul class="hero-points">
+            <li>Abre no navegador, sem instalar aplicativo</li>
+            <li>Um link para enviar a todos os clientes</li>
+            <li>Visual adaptado ao seu segmento</li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <button class="phone" id="hero-phone" aria-label="Abrir esta loja na demonstração">
+            <span class="phone-notch" aria-hidden="true"></span>
+            <div class="phone-screen"><div id="hero-catalog" class="is-preview" aria-hidden="true"></div></div>
+          </button>
+          <p class="hero-seg"><span id="hero-seg"></span> · toque para experimentar</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= DEMONSTRAÇÃO ======================= -->
+    <section class="demo" id="demo">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="eyebrow">Demonstração ao vivo</p>
+          <h2>Imagine sua loja aqui.</h2>
+          <p>Escolha o segmento do seu negócio. O catálogo muda por inteiro: produtos, categorias, opções de compra e identidade visual. Navegue, pesquise, abra os produtos e monte um pedido como se fosse seu cliente.</p>
+        </div>
+
+        <div class="demo-bar">
+          <div class="seg-picker" id="seg-picker" role="tablist" aria-label="Segmento da loja"></div>
+          <div class="view-toggle" role="group" aria-label="Tamanho da tela">
+            <button data-view="phone" aria-pressed="false">Celular</button>
+            <button data-view="desktop" class="on" aria-pressed="true">Computador</button>
+          </div>
+        </div>
+
+        <div class="demo-stage">
+          <div class="device" id="demo-frame" data-view="desktop">
+            <div class="device-bar" aria-hidden="true"><i></i><i></i><i></i><span class="device-url"><b>🔒</b> <span id="demo-url"></span></span></div>
+            <div id="demo-catalog" class="device-screen"></div>
+          </div>
+
+          <aside class="demo-side">
+            <p class="eyebrow">Você está vendo</p>
+            <h3 id="demo-store"></h3>
+            <p class="demo-note">Loja fictícia, criada para demonstração.</p>
+            <p class="demo-label">Neste modelo</p>
+            <ul class="demo-features" id="demo-features"></ul>
+            <div class="demo-try">
+              <p class="demo-label">Experimente</p>
+              <ol>
+                <li>Busque um produto</li>
+                <li>Abra a ficha e troque a cor ou o tamanho</li>
+                <li>Adicione à sacola e envie o pedido</li>
+              </ol>
+            </div>
+            <div class="demo-after" id="demo-after">
+              <strong>Gostou do resultado?</strong>
+              <p>É assim que os pedidos dos seus clientes chegariam.</p>
+              <a class="btn" data-wa="catalog" href="#contato">Quero o meu assim</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= SEGMENTOS ======================= -->
+    <section class="segs">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="eyebrow">Um sistema, vários negócios</p>
+          <h2>Cada segmento com a experiência que faz sentido.</h2>
+          <p>Loja de roupas pede tamanho e cor. Autopeças pede código e aplicação. Mercado pede quantidade e embalagem. O catálogo se organiza de acordo com o que o seu cliente precisa ver.</p>
+        </div>
+        <div class="seg-grid reveal" id="seg-grid"></div>
+      </div>
+    </section>
+
+    <!-- ======================= BENEFÍCIOS ======================= -->
+    <section class="benefits" id="beneficios">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="eyebrow">Por que ter um catálogo digital</p>
+          <h2>Menos tempo respondendo, mais tempo vendendo.</h2>
+        </div>
+        <div class="ben-grid">
+          <article class="ben big reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z M4 9h16 M9 9v10"/></svg>
+            <h3>Todos os seus produtos em um só lugar</h3>
+            <p>Fotos, preços, descrições e opções organizados por categoria. Seu cliente encontra o que procura sem precisar perguntar.</p>
+          </article>
+          <article class="ben big reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1 M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>
+            <h3>Um link para compartilhar com todo mundo</h3>
+            <p>Coloque na bio do Instagram, no status e na mensagem automática do WhatsApp. Abre direto no celular, sem instalar nada.</p>
+          </article>
+          <article class="ben reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1L19 8l-3-3L5 16l-1 4z"/></svg><h3>Atualização simples</h3><p>Pelo painel você muda preço, troca fotos e cadastra novidades.</p></article>
+          <article class="ben reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12 M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z"/></svg><h3>Esgotado com um toque</h3><p>Marque o produto como esgotado ou oculto sem precisar apagar.</p></article>
+          <article class="ben reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z M9 8V6a3 3 0 0 1 6 0v2"/></svg><h3>Pedido pronto no WhatsApp</h3><p>O cliente monta a sacola e a mensagem chega organizada, com itens e total.</p></article>
+          <article class="ben reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v18H7z M11 18h2"/></svg><h3>Feito para o celular</h3><p>Rápido e confortável na tela pequena, onde seus clientes estão.</p></article>
+          <article class="ben big reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.5 5 5.5.8-4 3.9 1 5.5-5-2.6-5 2.6 1-5.5-4-3.9 5.5-.8z"/></svg><h3>Apresentação profissional</h3><p>Sua marca, suas cores e seus produtos com cara de loja de verdade.</p></article>
+          <article class="ben big reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16 M4 12h10 M4 18h6"/></svg><h3>Chega de mandar foto por foto</h3><p>Em vez de repetir preço e fotos para cada pessoa, envie o link.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= COMO FUNCIONA ======================= -->
+    <section class="how" id="como-funciona">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="eyebrow">Como funciona</p>
+          <h2>Do seu estoque para o celular do cliente.</h2>
+        </div>
+        <ol class="steps">
+          <li class="reveal"><b>1</b><h3>Você nos conta sobre a loja</h3><p>Nome, cores, categorias e os produtos que quer mostrar.</p></li>
+          <li class="reveal"><b>2</b><h3>A <span data-brand>Vitro</span> monta o catálogo</h3><p>Você recebe uma prévia para aprovar antes de divulgar.</p></li>
+          <li class="reveal"><b>3</b><h3>Compartilhe o link</h3><p>Seus clientes navegam, escolhem e enviam o pedido pelo WhatsApp.</p></li>
+          <li class="reveal"><b>4</b><h3>Atualize quando quiser</h3><p>Pelo painel da loja: produtos, preços, fotos, categorias e dados de contato.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ======================= DÚVIDAS ======================= -->
+    <section class="faq" id="duvidas">
+      <div class="wrap faq-in">
+        <div class="sec-head left reveal">
+          <p class="eyebrow">Dúvidas</p>
+          <h2>Perguntas frequentes.</h2>
+          <p>Não encontrou o que procura? <a data-wa="default" href="#contato">Fale com a gente</a>.</p>
+        </div>
+        <div class="faq-list">
+          <details class="reveal"><summary>As lojas desta página são reais?</summary><p>Não. Todas as lojas, produtos, preços e contatos desta demonstração são fictícios e servem só para mostrar como o catálogo funciona em cada segmento.</p></details>
+          <details class="reveal"><summary>O pedido é enviado de verdade?</summary><p>Nesta demonstração, não: o envio é simulado e nenhuma mensagem sai do seu aparelho. No catálogo real, ao finalizar, o cliente é levado ao WhatsApp da loja com a mensagem do pedido já escrita, e só envia se quiser.</p></details>
+          <details class="reveal"><summary>O catálogo faz pagamento on-line?</summary><p>Não. O catálogo organiza os produtos e o pedido; pagamento, entrega e confirmação de estoque são combinados diretamente entre você e o cliente pelo WhatsApp.</p></details>
+          <details class="reveal"><summary>Meu cliente precisa baixar algum aplicativo?</summary><p>Não. O catálogo abre pelo link no navegador do celular ou do computador.</p></details>
+          <details class="reveal"><summary>Consigo alterar os produtos sozinho?</summary><p>Sim. No painel da loja você cadastra e edita produtos, preços, tamanhos e cores, envia até 6 fotos por produto, marca itens como esgotados ou ocultos e organiza as categorias.</p></details>
+          <details class="reveal"><summary>Funciona para o meu tipo de negócio?</summary><p>Se você vende produtos e atende pelo WhatsApp, é bem provável que sim. Experimente os modelos acima e, se o seu segmento não estiver na lista, fale com a gente.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= CHAMADA FINAL ======================= -->
+    <section class="final" id="contato">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap final-in reveal">
+        <p class="eyebrow">Sua vez</p>
+        <h2>Imagine o seu catálogo com a sua marca.</h2>
+        <p>Conte para a gente o que você vende. Mostramos como ficaria a sua loja, sem compromisso.</p>
+        <div class="hero-cta center">
+          <a class="btn lg light" data-wa="catalog" href="#contato">Quero meu catálogo</a>
+          <a class="btn ghost lg on-dark" data-wa="demo" href="#contato">Solicitar demonstração</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <a class="logo" href="#topo"><span class="logo-mark" aria-hidden="true"></span><span data-brand>Vitro</span></a>
+      <p>Catálogos digitais para pequenos comércios · <span data-domain>meusite.com.br</span></p>
+      <p class="muted">© <span id="year"></span> <span data-brand>Vitro</span>. As lojas exibidas nesta página são fictícias.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,37 @@
+import { tire, oilCan, sparkPlug, brakeDisc, battery, oilFilter, wiper, headlight } from '../../art/extra.js';
+
+export default {
+  id: 'autopecas',
+  label: 'Autopeças',
+  short: 'Autopeças',
+  store: {
+    name: 'Torque Autopeças', mark: 'TORQUE', tagline: 'Peças, óleos e acessórios para seu veículo',
+    address: 'Av. dos Motoristas, 1500 (endereço fictício)', hours: 'Seg a sex 8h–18h · Sáb 8h–12h',
+    phone: '(00) 90000-0008', instagram: '@torque.demo',
+  },
+  theme: { font: 'industrial', bg: '#EEF0F2', surface: '#FFFFFF', ink: '#14171A', muted: '#5F6670', line: '#D9DDE2', accent: '#F2C230', accentInk: '#14171A', tile: '#E3E6EA', radius: 6, header: '#14171A' },
+  layout: { card: 'list', columns: 2, hero: 'utility', chips: 'tabs', quickAdd: true, showCode: true },
+  banner: { eyebrow: 'Encontre a peça certa', title: 'Diga o modelo do carro, a gente confere a peça', text: 'Busque pelo nome ou código. Cada item informa a compatibilidade e a loja confirma pelo WhatsApp antes de separar.', art: ['t1', 't2'] },
+  labels: { size: 'Aplicação', color: 'Versão', specs: 'Compatibilidade e ficha' },
+  categories: [{ id: 'motor', name: 'Motor e óleo' }, { id: 'freios', name: 'Freios' }, { id: 'eletrica', name: 'Elétrica' }, { id: 'rodas', name: 'Pneus' }, { id: 'acessorios', name: 'Acessórios' }],
+  products: [
+    { id: 't1', name: 'Pneu Aro 15 185/65', code: 'PN-18565R15', cat: 'rodas', price: 389.9, oldPrice: 429.9, tags: ['destaque'], art: () => tire(),
+      desc: 'Pneu de passeio com boa aderência no molhado e rodagem silenciosa.', specs: { Medida: '185/65 R15', 'Índice de carga': '88H', Compatível: 'Hatch e sedãs compactos' } },
+    { id: 't2', name: 'Óleo Sintético 5W-30', code: 'OL-5W30-1L', cat: 'motor', price: 54.9, tags: ['destaque'], sizes: ['1 litro', 'Kit 4 litros'], sizePrices: { 'Kit 4 litros': 199.9 }, art: () => oilCan(),
+      desc: 'Lubrificante sintético para motores flex e gasolina.', specs: { Viscosidade: '5W-30', Tipo: 'Sintético', Norma: 'API SP' } },
+    { id: 't3', name: 'Filtro de Óleo', code: 'FO-1020', cat: 'motor', price: 32.9, art: () => oilFilter(),
+      desc: 'Retenção eficiente de impurezas. Troque junto com o óleo.', specs: { Rosca: '3/4" - 16', Compatível: 'Consulte a aplicação' } },
+    { id: 't4', name: 'Jogo de Velas de Ignição', code: 'VI-4P-IR', cat: 'motor', price: 119.9, tags: ['novo'], art: () => sparkPlug(),
+      desc: 'Jogo com 4 velas de irídio, maior durabilidade e partida mais fácil.', specs: { Quantidade: '4 unidades', Eletrodo: 'Irídio' } },
+    { id: 't5', name: 'Disco de Freio Ventilado (par)', code: 'DF-256V', cat: 'freios', price: 289.9, art: () => brakeDisc(),
+      desc: 'Par de discos dianteiros ventilados.', specs: { Diâmetro: '256 mm', Tipo: 'Ventilado', Venda: 'Par' } },
+    { id: 't6', name: 'Bateria 60Ah Selada', code: 'BT-60AH', cat: 'eletrica', price: 499.9, oldPrice: 549.9, art: () => battery(),
+      desc: 'Livre de manutenção, com garantia de 18 meses.', specs: { Capacidade: '60 Ah', Tensão: '12 V', Garantia: '18 meses' } },
+    { id: 't7', name: 'Farol Dianteiro', code: 'FR-DIR-ESQ', cat: 'eletrica', price: 349.9, sizes: ['Lado direito', 'Lado esquerdo'], art: () => headlight(),
+      desc: 'Farol completo com regulagem. Informe o lado na hora do pedido.', specs: { Lâmpada: 'H4', Compatível: 'Consulte a aplicação' } },
+    { id: 't8', name: 'Palheta Limpador (par)', code: 'PL-2618', cat: 'acessorios', price: 69.9, art: () => wiper(),
+      desc: 'Palhetas de silicone, limpeza sem ruído.', specs: { Medidas: '26" + 18"', Material: 'Silicone' } },
+    { id: 't9', name: 'Pastilha de Freio Cerâmica', code: 'PF-CER-01', cat: 'freios', price: 139.9, stock: 'out', art: () => brakeDisc('#2F80ED'),
+      desc: 'Menos poeira e frenagem silenciosa.', specs: { Material: 'Cerâmica', Eixo: 'Dianteiro' } },
+  ],
+};
