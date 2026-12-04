@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Maria Flor Confeitaria · Catálogo</title>
+<meta name="description" content="Prévia de catálogo on-line feita para Maria Flor Confeitaria.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0D120E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--bg:#0D120E;--bg2:#121A14;--card:#18221A;--line:#2C3D2F;--fg:#F1F8F2;--muted:#A6BCA9;--acc:#F28DA6;--acc2:#BFE3C5;--ok:#3DD68C;--wab:#005C4B;
+--display:"Playfair Display",Georgia,serif;--body:"Manrope",system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 var(--body);min-height:100vh}
+button,input,textarea{font:inherit;color:inherit}
+.wrap{max-width:520px;margin:0 auto;padding:0 16px}
+.hero{padding:calc(env(safe-area-inset-top) + 22px) 0 22px;background:radial-gradient(520px 340px at 90% -10%,color-mix(in srgb,var(--acc) 35%,transparent),transparent 60%),linear-gradient(180deg,var(--bg2),var(--bg))}
+.top{display:flex;justify-content:space-between;align-items:center}
+.badge{font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--acc2);border:1px solid color-mix(in srgb,var(--acc2) 40%,transparent);border-radius:999px;padding:5px 10px}
+.open{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}.open i{width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.brand{display:flex;gap:14px;align-items:center;margin-top:18px}
+.mono{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font:700 28px var(--display);color:var(--bg);background:linear-gradient(145deg,var(--acc2),var(--acc))}
+h1{font:700 32px/1.02 var(--display);margin:0}
+.addr{font-size:13px;color:var(--muted);margin-top:6px}.stars{color:var(--acc)}
+.pitch{color:var(--muted);margin:16px 0 0}
+.chips{display:flex;gap:8px;overflow:auto;padding:16px 0 4px;scrollbar-width:none;position:sticky;top:0;background:var(--bg);z-index:5}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;white-space:nowrap;cursor:pointer;font-weight:600;font-size:14px}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 30px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.art{aspect-ratio:1/1;display:grid;place-items:center;font-size:52px;position:relative;background:radial-gradient(circle at 30% 25%,color-mix(in srgb,var(--acc2) 30%,transparent),transparent 55%),linear-gradient(160deg,var(--bg2),color-mix(in srgb,var(--acc) 25%,var(--card)))}
+.tag{position:absolute;left:8px;top:8px;font-size:10px;font-weight:800;letter-spacing:.08em;background:var(--acc);color:var(--bg);border-radius:999px;padding:3px 8px}
+.pb{padding:10px 12px 12px;display:flex;flex-direction:column;gap:2px;flex:1}
+.pb b{font-size:14px;line-height:1.25}.pb small{color:var(--muted);font-size:12px}
+.pf{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:8px}
+.pr{font-weight:800;color:var(--acc2)}
+.add{width:34px;height:34px;border-radius:12px;border:0;background:var(--acc);color:var(--bg);font-size:20px;font-weight:800;cursor:pointer}
+.qty{display:flex;align-items:center;gap:8px}.qty button{width:30px;height:30px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);cursor:pointer;font-weight:800}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(0deg,var(--bg) 70%,transparent);z-index:9}
+.bar button{width:100%;max-width:488px;display:flex;justify-content:space-between;margin:0 auto;border:0;border-radius:16px;padding:15px 18px;background:var(--acc);color:var(--bg);font-weight:800;cursor:pointer}
+.bar button[disabled]{background:var(--card);color:var(--muted);cursor:default}
+.sheet{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:flex-end;z-index:20}
+.sheet[hidden]{display:none}
+.sh{background:var(--bg2);width:100%;max-width:520px;margin:0 auto;border-radius:24px 24px 0 0;padding:20px 16px calc(20px + env(safe-area-inset-bottom));max-height:88vh;overflow:auto;border:1px solid var(--line)}
+.sh h2{font:700 24px var(--display);margin:0 0 12px}
+.li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.li span{font-size:14px}.tot{display:flex;justify-content:space-between;font-weight:800;font-size:17px;margin:14px 0}
+.inp{width:100%;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin-top:8px}
+.go{width:100%;border:0;border-radius:16px;padding:15px;background:#25D366;color:#062;font-weight:800;margin-top:14px;cursor:pointer}
+.ghost{width:100%;border:1px solid var(--line);background:transparent;border-radius:16px;padding:13px;margin-top:10px;cursor:pointer;color:var(--muted)}
+.phone{background:#0B141A;border-radius:18px;overflow:hidden;margin-top:14px;border:1px solid #1f2c33}
+.ph-h{display:flex;gap:10px;align-items:center;padding:10px 12px;background:#202C33}.ph-h .mono{width:34px;height:34px;border-radius:50%;font-size:16px}
+.ph-h small{display:block;color:#8696A0;font-size:11px}
+.msg{background:var(--wab);color:#E9EDEF;margin:12px;padding:10px 12px;border-radius:10px 0 10px 10px;white-space:pre-wrap;font-size:14px;margin-left:40px}
+.igor{margin:10px 0 120px;border-radius:22px;padding:20px;border:1px solid var(--line);background:var(--card)}
+.igor b.t{font:700 20px var(--display)}.igor p{color:var(--muted);margin:8px 0 0}.igor ul{margin:12px 0 0;padding:0;list-style:none}.igor li{padding:3px 0}.igor li::before{content:"✓  ";color:var(--acc)}
+.foot{text-align:center;color:var(--muted);font-size:12px;padding:0 0 130px}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="top"><span class="badge">DEMONSTRAÇÃO</span><span class="open"><i></i>Catálogo on-line</span></div>
+  <div class="brand"><div class="mono">M</div><div><h1>Maria Flor<br>Confeitaria</h1><div class="addr"><span class="stars">★★★★★</span> 5,0 no Google · Cruzeiro do Sul · Aparecida</div></div></div>
+  <p class="pitch">Bolos, bentô cakes e doces de festa. O cliente escolhe, monta a encomenda e ela chega pronta no WhatsApp.</p>
+</div></header>
+<main class="wrap">
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+  <section class="igor">
+    <b class="t">Igor Oliveira · soluções digitais</b>
+    <p>Gostou? Eu monto isso para a Maria Flor, com os seus produtos, suas fotos e seus preços.</p>
+    <ul><li>Link próprio para o Instagram e o WhatsApp</li><li>Pedido pronto no seu WhatsApp, sem ficar mandando foto por foto</li><li>Você troca preços e produtos quando quiser</li></ul>
+    <p style="margin-top:12px"><b style="color:var(--fg)">Responda a mensagem de quem te enviou este link.</b></p>
+  </section>
+  <div class="foot">Prévia feita para Maria Flor Confeitaria · produtos e valores de exemplo · Igor Oliveira · soluções digitais</div>
+</main>
+<div class="bar"><button id="ver" disabled><span id="bq">Escolha os produtos</span><span id="bt"></span></button></div>
+<div class="sheet" id="sheet" hidden><div class="sh" id="sh"></div></div>
+<script>
+const P=[{"c": "Bolos", "n": "Bolo decorado (kg)", "d": "Para aniversário e festa", "p": 120, "ic": "🎂", "tag": "MAIS PEDIDO"}, {"c": "Bolos", "n": "Bolo de pote vulcão", "d": "Cobertura escorrendo", "p": 45, "ic": "🍫"}, {"c": "Bentô cake", "n": "Bentô cake", "d": "Mini bolo com frase", "p": 60, "ic": "🍰", "tag": "NOVO"}, {"c": "Bentô cake", "n": "Bentô + 4 docinhos", "d": "Kit presente", "p": 75, "ic": "🎁"}, {"c": "Docinhos", "n": "Cento de docinhos", "d": "Vários sabores", "p": 150, "ic": "🍬"}, {"c": "Docinhos", "n": "Cento de docinhos finos", "d": "Para casamento e 15 anos", "p": 230, "ic": "🌸"}], CATS=["Bolos", "Bentô cake", "Docinhos"], LOJA="Maria Flor Confeitaria", INI="M";
+const $=(i)=>document.getElementById(i), R=(v)=>"R$ "+v.toLocaleString("pt-BR",{minimumFractionDigits:0});
+const esc=(s)=>String(s).replace(/[&<>"]/g,(c)=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
+const Q={}; let cat="Todos";
+function chips(){$("chips").innerHTML=["Todos",...CATS].map(c=>`<button class="chip" aria-pressed="${c===cat}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+  for(const b of $("chips").children)b.onclick=()=>{cat=b.dataset.c;chips();grid()};}
+function grid(){$("grid").innerHTML=P.map((p,i)=>[p,i]).filter(([p])=>cat==="Todos"||p.c===cat).map(([p,i])=>`<article class="p"><div class="art">${p.ic}${p.tag?`<span class="tag">${p.tag}</span>`:""}</div>
+  <div class="pb"><b>${esc(p.n)}</b><small>${esc(p.d)}</small><div class="pf"><span class="pr">${R(p.p)}</span>${Q[i]?`<span class="qty"><button data-m="${i}">−</button>${Q[i]}<button data-a="${i}">+</button></span>`:`<button class="add" data-a="${i}" aria-label="Adicionar">+</button>`}</div></div></article>`).join("");
+  for(const b of $("grid").querySelectorAll("[data-a]"))b.onclick=()=>{Q[b.dataset.a]=(Q[b.dataset.a]||0)+1;grid();bar()};
+  for(const b of $("grid").querySelectorAll("[data-m]"))b.onclick=()=>{const k=b.dataset.m;Q[k]--;if(!Q[k])delete Q[k];grid();bar()};}
+const itens=()=>Object.entries(Q).map(([i,q])=>({...P[i],q}));
+const total=()=>itens().reduce((t,x)=>t+x.p*x.q,0);
+function bar(){const n=itens().reduce((t,x)=>t+x.q,0);$("ver").disabled=!n;$("bq").textContent=n?`Ver pedido (${n})`:"Escolha os produtos";$("bt").textContent=n?R(total()):"";}
+function abrir(){const L=itens();$("sh").innerHTML=`<h2>Seu pedido</h2>${L.map(x=>`<div class="li"><span>${x.q}× ${esc(x.n)}</span><b>${R(x.p*x.q)}</b></div>`).join("")}
+  <div class="tot"><span>Total</span><span>${R(total())}</span></div>
+  <input class="inp" id="nm" placeholder="Seu nome" maxlength="30"><textarea class="inp" id="ob" rows="2" placeholder="Observação (opcional)" maxlength="140"></textarea>
+  <button class="go" id="env">Enviar pedido pelo WhatsApp</button><button class="ghost" id="fch">Continuar escolhendo</button>`;
+  $("sheet").hidden=false;$("fch").onclick=()=>$("sheet").hidden=true;$("env").onclick=enviar;}
+function enviar(){const nm=($("nm").value.trim()||"Cliente"),ob=$("ob").value.trim();
+  const txt=`Olá! Sou ${nm} e quero fazer este pedido:\n${itens().map(x=>`• ${x.q}× ${x.n} (${R(x.p*x.q)})`).join("\n")}\nTotal: ${R(total())}${ob?`\nObs.: ${ob}`:""}`;
+  $("sh").innerHTML=`<h2>Pedido enviado ✓</h2><p style="color:var(--muted);margin:0">Nesta demonstração nada é enviado de verdade. É assim que o pedido chega no WhatsApp da loja:</p>
+  <div class="phone"><div class="ph-h"><div class="mono">${INI}</div><div><b>${esc(LOJA)}</b><small>conta comercial</small></div></div><div class="msg">${esc(txt)}</div></div>
+  <button class="ghost" id="nv">Fazer outro pedido</button>`;
+  $("nv").onclick=()=>{for(const k in Q)delete Q[k];$("sheet").hidden=true;grid();bar()};}
+$("ver").onclick=abrir;$("sheet").onclick=(e)=>{if(e.target.id==="sheet")$("sheet").hidden=true};
+chips();grid();bar();
+</script>
+</body>
+</html>
